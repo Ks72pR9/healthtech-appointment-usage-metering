@@ -1,0 +1,19 @@
+# healthtech-appointment-usage-metering
+
+> Python appointment usage metering with patient-safe operational notifications
+
+## What this repository proves
+
+User outcome: Models a customer billing decision and a patient-safe operational notification.
+Use case: healthtech usage metering
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.usage.timeseries`
+
+Infrai capabilities used: account.usage.timeseries, account.budget.set, account.keys.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_appointment_meter.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
